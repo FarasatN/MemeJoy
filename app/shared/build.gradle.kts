@@ -51,6 +51,9 @@ kotlin {
         androidMain.dependencies {
             implementation(libs.compose.uiToolingPreview)
             implementation(libs.compose.uiTooling)
+
+            implementation(libs.bundles.koin.android)
+
         }
         commonMain.dependencies {
             api(project(":core"))
@@ -60,8 +63,16 @@ kotlin {
             implementation(libs.compose.ui)
             implementation(libs.compose.components.resources)
             implementation(libs.compose.uiToolingPreview)
-            implementation(libs.androidx.lifecycle.viewmodelCompose)
-            implementation(libs.androidx.lifecycle.runtimeCompose)
+//            implementation(libs.androidx.lifecycle.viewmodelCompose)
+//            implementation(libs.androidx.lifecycle.runtimeCompose)
+            implementation(libs.material3.adaptive)
+            implementation(libs.material3.adaptive.layout)
+            implementation(libs.compose.ui.backhandler)
+            implementation(libs.kotlinx.serialization.json)
+            implementation(libs.coil.compose)
+            implementation(libs.jetbrains.compose.navigation)
+            implementation(libs.bundles.koin.common)
+            implementation(libs.bundles.androidx.lifecycle)
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)

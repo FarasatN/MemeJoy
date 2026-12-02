@@ -22,6 +22,7 @@ dependencies {
 android {
     namespace = "com.farasatnovruzov.memejoy"
     compileSdk = libs.versions.android.compileSdk.get().toInt()
+    compileSdkExtension = 2
 
     defaultConfig {
         applicationId = "com.farasatnovruzov.memejoy"
