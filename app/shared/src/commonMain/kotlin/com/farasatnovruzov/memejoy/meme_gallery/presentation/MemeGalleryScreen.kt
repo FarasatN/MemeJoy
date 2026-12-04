@@ -32,8 +32,8 @@ fun MemeGalleryScreen(
         }
     ) {innerPadding->
 
-        LazyVerticalStaggeredGrid(
-           columns = StaggeredGridCells.Adaptive(150.dp)
-        )
+//        LazyVerticalStaggeredGrid(
+//           columns = StaggeredGridCells.Adaptive(150.dp)
+//        )
     }
 }
